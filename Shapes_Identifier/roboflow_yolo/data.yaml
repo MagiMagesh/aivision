@@ -1,0 +1,10 @@
+names:
+- Circle
+- Square
+- Triangle
+- Hexagon
+nc: 4
+path: /Users/magesh/Magesh/Magesh Tech/AIVision/roboflow_yolo
+test: test/images
+train: train/images
+val: valid/images

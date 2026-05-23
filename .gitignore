@@ -1,0 +1,67 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# ── Secrets & local config ───────────────────────────────────────────────────
+.env
+.env.*
+*.pem
+credentials.json
+
+# ── OS & editors ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── YOLO / Ultralytics (large binaries & training artifacts) ─────────────────
+*.pt
+*.pth
+*.onnx
+*.engine
+runs/
+wandb/
+mlruns/
+
+# ── Datasets & captured media (regenerate via collect_data / Roboflow) ─────
+Shapes_Identifier/dataset/
+Shapes_Identifier/yolo_dataset/
+Shapes_Identifier/yolo_dataset_my/
+Shapes_Identifier/roboflow_yolo/images/
+Shapes_Identifier/roboflow_yolo/**/images/
+Shapes_Identifier/shapes_image/
+Shapes_Identifier/__pycache__/
+
+# ── Runtime outputs ──────────────────────────────────────────────────────────
+violations/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# ── Logs & caches ────────────────────────────────────────────────────────────
+*.log
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
