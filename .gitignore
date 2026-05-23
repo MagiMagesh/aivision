@@ -49,6 +49,7 @@ Shapes_Identifier/roboflow_yolo/images/
 Shapes_Identifier/roboflow_yolo/**/images/
 Shapes_Identifier/shapes_image/
 Shapes_Identifier/__pycache__/
+Object_Detector/__pycache__/
 
 # ── Runtime outputs ──────────────────────────────────────────────────────────
 violations/
